@@ -1,0 +1,6 @@
+@Gestion_de_usuarios_confiamed_HostAddress = http://localhost:5130
+
+GET {{Gestion_de_usuarios_confiamed_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
